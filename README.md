@@ -1,0 +1,1 @@
+# projeto-gestao-LogiTech-2026
