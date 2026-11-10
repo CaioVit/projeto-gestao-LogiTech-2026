@@ -1,0 +1,11 @@
+produto_id,produto,categoria,estoque_atual,preco_venda,custo_unitario,demanda_mensal,vendas_periodo,cobertura_meses
+P001,Arroz 5kg,Alimentos,120,28.5,19.0,35,53,3.43
+P002,Feijão 1kg,Alimentos,85,8.9,5.8,22,57,3.86
+P003,Óleo 900ml,Alimentos,140,6.8,4.4,40,80,3.5
+P004,Café 500g,Alimentos,65,18.0,12.0,18,39,3.61
+P005,Açúcar 5kg,Alimentos,95,17.5,11.2,25,44,3.8
+P006,Detergente 500ml,Limpeza,160,2.8,1.6,45,115,3.56
+P007,Sabão em pó 1kg,Limpeza,72,12.5,8.1,20,48,3.6
+P008,Papel higiênico 12un,Higiene,54,19.9,13.5,16,36,3.38
+P009,Shampoo 350ml,Higiene,48,14.9,9.2,14,33,3.43
+P010,Água sanitária 1L,Limpeza,110,4.2,2.6,30,61,3.67

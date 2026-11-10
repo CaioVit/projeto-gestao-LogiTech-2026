@@ -1,0 +1,6 @@
+Problema,Gravidade,Urgencia,Tendencia,Total_GUT,Prioridade
+Credenciais compartilhadas,5,5,4,100,1
+Ausência de backup testado,5,4,4,80,2
+Repositório com dados sensíveis,5,4,3,60,3
+Falta de revisão de alterações,3,3,4,36,4
+Dispositivos desatualizados,4,3,3,36,5
