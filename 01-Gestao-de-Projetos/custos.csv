@@ -1,7 +1,7 @@
 Item,Quantidade,Custo_unitario_R$,Total_R$,Observacao
-Computador existente,1,0,0,Recurso disponível
-Internet,1,80,80,Rateio estimado
-Armazenamento em nuvem,1,0,0,Plano gratuito
-Ferramentas Python,1,0,0,Software livre
-Reserva,1,50,50,Estimativa didática
-Total,,,,130
+Computador existente,1,0,0,Recurso disponível sem desembolso adicional
+Internet (rateio mensal),1,80,80,Estimativa de rateio para execução do projeto
+Armazenamento em nuvem,1,0,0,Plano gratuito considerado na simulação
+Ferramentas Python,1,0,0,Software livre e bibliotecas gratuitas
+Reserva,1,50,50,Reserva didática estimada; não é despesa comprovada
+Total estimado,,,,130

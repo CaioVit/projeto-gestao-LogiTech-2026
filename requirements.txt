@@ -1,0 +1,2 @@
+# Dependência opcional apenas para gerar os gráficos.
+matplotlib>=3.7

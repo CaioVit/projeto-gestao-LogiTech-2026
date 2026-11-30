@@ -1,11 +1,17 @@
-Atividade,Coordenação,Analista de Dados,Segurança,Pesquisa Operacional,Revisão
-Definir escopo,A,C,C,C,R
-Preparar base,C,A,I,C,R
-Desenvolver ETL,I,A,I,C,R
-Calcular KPIs,I,A,C,C,R
-Mapear ameaças,C,I,A,I,R
-Matriz GUT,C,C,A,I,R
-Modelo de estoque,I,C,C,A,R
-Modelo de distribuição,I,C,I,A,R
-Relatório final,A,C,C,C,R
-Apresentação,A,C,C,C,R
+Atividade,Coordenação,Análise de Dados,Segurança,Pesquisa Operacional,Revisão
+Definir problema e escopo,A,C,C,C,R
+Validar requisitos e critérios,A,C,C,C,R
+Preparar base de dados,I,A,I,C,R
+Validar qualidade dos dados,I,A,C,C,R
+Desenvolver ETL,I,A,C,I,R
+Calcular e interpretar KPIs,I,A,C,C,R
+Gerar visualizações,I,A,I,C,R
+Mapear ameaças e controles,C,I,A,C,R
+Elaborar análise LGPD,C,I,A,I,R
+Calcular Matriz GUT,C,C,A,I,R
+Desenvolver modelo de reposição,I,C,C,A,R
+Desenvolver modelo de distribuição,I,C,I,A,R
+Executar análise de cenários,C,C,C,A,R
+Integrar relatório final,A,C,C,C,R
+Revisar apresentação e vídeo,A,C,C,C,R
+Validar pacote de entrega,A,C,C,C,R
