@@ -74,5 +74,5 @@ A página de apresentação da disciplina orienta criar uma pasta compartilhada 
 
 A página de apresentação informa a data de fechamento de **30 de novembro de 2026**. O roteiro de vídeo deste repositório foi preparado para aproximadamente 10 minutos; confirme a duração máxima oficial na página 11 do portal antes de gravar. Confira também as instruções complementares das páginas específicas.
 
-## 11. Limitações
+## 10. Limitações
 A amostra contém dez SKUs, dois meses simulados e apenas dois centros/três regiões. Os modelos são determinísticos e não consideram lead time, incerteza, frota, janelas de entrega ou dados reais. Resultados servem para demonstrar método e não devem ser interpretados como recomendações de uma operação comercial.
