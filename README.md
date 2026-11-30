@@ -18,7 +18,6 @@ O projeto demonstra como combinar gestão de projetos, análise de dados, segura
 02-Analise-de-Dados/         CSVs, ETL, KPIs, testes e gráfico
 03-Seguranca/                Ameaças, LGPD, Matriz GUT e autenticação
 04-Pesquisa-Operacional/     Modelos de reposição, distribuição e cenários
-05-Entrega-Final/            Relatório, caderno, slides, PDF, roteiro e checklist
 ```
 
 A divisão foi organizada por frentes de trabalho/disciplina, mantendo a pasta de entrega final separada. Como o arquivo do portal fornecido mostra os links das páginas específicas, mas não traz o conteúdo delas, confira nas páginas 3–6 se os nomes e os entregáveis de cada disciplina correspondem exatamente a esta organização.
